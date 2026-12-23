@@ -1,21 +1,16 @@
 # dekukoda41
 
-Sysadmin and builder. Localization, automation, and practical tools for ERPNext and the terminal.
+Sysadmin in Algeria. I build ERPNext and Frappe tools for local businesses:
+company registration (NIF, NIS, RC), BTPH job titles, and public-works fleet
+management.
 
-## Start here
+Right now I'm building **Quest** — ERPNext apps for Algerian construction
+companies. It covers work orders, breakdowns, compliance reminders and
+maintenance. The repo is private while it stabilizes; email me if you want a
+walkthrough.
 
-- [sotrama](https://github.com/dekukoda41/sotrama) — Algerian localization + TP fleet management for ERPNext. Adds NIF/NIS/RC to Company and a full public-works fleet module. MIT licensed.
-- [pin avatar](https://github.com/dekukoda41) — profile picture (the geometric mark above).
+I like small, version-controlled customizations that survive `bench update`.
 
-## Currently
+**Stack** · Python · Frappe / ERPNext · Bash · systemd · Git
 
-Maintaining `sotrama` — an ERPNext app used by Algerian construction companies holding a Grade 8 classification. Shipping small, version-controlled customizations that survive `bench update`.
-
-## Tech stack
-
-Python, Bash, Frappe / ERPNext, Git, systemd
-
-## Reach me
-
-- Issues on any repo above
-- dekukoda41@users.noreply.github.com
+[Website](https://dekukoda41.github.io) · [Email](mailto:dekukoda41@users.noreply.github.com)
