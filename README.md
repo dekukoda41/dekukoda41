@@ -1,7 +1,7 @@
 # dekukoda41
 
-Sysadmin in Algeria. I look after Linux servers and build ERPNext tools for local
-businesses — small, version-controlled customizations that survive `bench update`.
+Sysadmin in Algeria. I look after Linux distor and servers and side project build ERPNext 
+tools for localbusinesses — small, version-controlled customizations that survive `bench update`.
 
 Currently building [**Quest**](https://github.com/dekukoda41/quest), MIT-licensed
 ERPNext and Frappe HR extensions for Algerian businesses: company setup, BTPH job
