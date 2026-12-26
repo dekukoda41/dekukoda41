@@ -1,18 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-fr-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-fr-light.png">
-  <img src="assets/banner-fr-light.png" alt="dekukoda41 — Je rends les serveurs ennuyeux. Les applis Frappe filent droit. Un chat en demi-teintes, lunettes rondes et nœud papillon rouge à motifs, devant un clavier, lance : Je ne crie pas. Je signale.">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg">
-  <img src="assets/ticker-light.svg" alt="Serveurs Linux · Frappe / ERPNext · Python · Bash · systemd · Git · Calme par conception · Sous surveillance féline">
+  <img src="assets/banner-fr-light.png" width="100%" alt="dekukoda41 — Je rends les serveurs ennuyeux. Les applis Frappe filent droit. Un chat en demi-teintes, lunettes rondes et nœud papillon rouge à motifs, devant un clavier, lance : Je ne crie pas. Je signale.">
 </picture>
 
 <div lang="fr">
 
-**English** · [Français](./README.fr.md) · [العربية](./README.ar.md)
+<sub>Serveurs Linux · Frappe / ERPNext · Python · Bash · systemd · Git · Calme par conception · Sous surveillance féline</sub>
 
+**English** · [Français](./README.fr.md) · [العربية](./README.ar.md)
 
 # dekukoda41
 

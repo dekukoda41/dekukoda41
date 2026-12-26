@@ -1,13 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-en-light.png">
-  <img src="assets/banner-en-light.png" alt="dekukoda41 — I make servers boring. Frappe apps behave. A halftone cat in round glasses and a red bow tie sits at a keyboard, saying: I'm not yelling, I'm alerting.">
+  <img src="assets/banner-en-light.png" width="100%" alt="dekukoda41 — I make servers boring. Frappe apps behave. A halftone cat in round glasses and a red bow tie sits at a keyboard, saying: I'm not yelling, I'm alerting.">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg">
-  <img src="assets/ticker-light.svg" alt="Linux servers · Frappe / ERPNext · Python · Bash · systemd · Git · Boring by design · Cat-supervised">
-</picture>
+
+<sub>Linux servers · Frappe / ERPNext · Python · Bash · systemd · Git · Boring by design · Cat-supervised</sub>
 
 **English** · [Français](./README.fr.md) · [العربية](./README.ar.md)
 

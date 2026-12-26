@@ -1,15 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ar-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-ar-light.png">
-  <img src="assets/banner-ar-light.png" alt="لافتة: dekukoda41 — أُبقي الخوادم مملّة. وتطبيقات Frappe مهذّبة. قطّة بأسلوب الطباعة النصفية، بنظارة مستديرة وربطة عنق حمراء منقّطة، أمام لوحة مفاتيح تقول: لا أصرخ. أُنبّه فقط.">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg">
-  <img src="assets/ticker-light.svg" alt="خوادم Linux · Frappe / ERPNext · Python · Bash · systemd · Git · مملّة عن قصد · بإشراف قطّة">
+  <img src="assets/banner-ar-light.png" width="100%" alt="لافتة: dekukoda41 — أُبقي الخوادم مملّة. وتطبيقات Frappe مهذّبة. قطّة بأسلوب الطباعة النصفية، بنظارة مستديرة وربطة عنق حمراء منقّطة، أمام لوحة مفاتيح تقول: لا أصرخ. أُنبّه فقط.">
 </picture>
 
 <div dir="rtl" lang="ar">
+
+<sub>خوادم Linux · Frappe / ERPNext · Python · Bash · systemd · Git · الهدوء مقصود · بإشراف قطّة</sub>
 
 [English](./README.md) · [Français](./README.fr.md) · **العربية**
 
