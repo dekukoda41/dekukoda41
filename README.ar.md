@@ -1,48 +1,30 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ar-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-ar-light.png">
-  <img src="assets/banner-ar-light.png" width="100%" alt="لافتة: dekukoda41 — أُبقي الخوادم مملّة. وتطبيقات Frappe مهذّبة. قطّة بأسلوب الطباعة النصفية، بنظارة مستديرة وربطة عنق حمراء منقّطة، أمام لوحة مفاتيح تقول: لا أصرخ. أُنبّه فقط.">
+  <img src="assets/banner-ar-light.png" width="100%" alt="dekukoda41، مسؤول أنظمة ومطوّر Frappe في الجزائر">
 </picture>
 
 <div dir="rtl" lang="ar">
 
-<sub>خوادم Linux · Frappe / ERPNext · Python · Bash · systemd · Git · الهدوء مقصود · بإشراف قطّة</sub>
-
 [English](./README.md) · [Français](./README.fr.md) · **العربية**
 
-# dekukoda41
+أدير خوادم Linux: النشر، والنسخ الاحتياطي، والخدمات، والصيانة. وأطوّر أيضًا تطبيقات Frappe وERPNext لمؤسسات جزائرية، خاصةً في قطاعي البناء والأشغال العمومية.
 
-**مدير أنظمة في الجزائر.** أُبقي خوادم Linux هادئة، وأبني أدوات Frappe / ERPNext صغيرة تبقى في مكانها.
+## المشروع الحالي: Quest
 
-أعتني بخوادم Linux والنسخ الاحتياطية والأعمال الخفية التي لا بريق لها، والتي تُبقي الأنظمة تعمل. وبعد الدوام، أبني تخصيصات ERPNext وFrappe HR تحت إدارة الإصدارات لشركات محلية — غالبًا مقاولات أشغال عامة — حيث تكون مسارات العمل محدّدة و`bench update` خصمًا متكررًا.
+يوسّع Quest نظامَي ERPNext وFrappe HR لقطاع البناء والأشغال العمومية والري (BTPH)، دون تعديل شيفرتهما الأساسية. المشروع قيد التطوير، وشيفرته غير منشورة بعد.
 
-## أعمال مختارة
+- **إعداد المؤسسة:** البيانات القانونية الجزائرية في سجل Company
+- **الموارد البشرية:** أكثر من 200 مسمّى وظيفي بالفرنسية خاص بالقطاع
+- **إدارة الأسطول:** المركبات، والسائقون، والصيانة، والأعطال، والفحوص، والتقارير
 
-**[Quest](https://dekukoda41.github.io/ar/#work)** · `نسخة تجريبية خاصة` · ERPNext + Frappe HR · Python
+## المهارات
 
-تطبيق Frappe وحداتي للشركات الجزائرية، يركّز على قطاع BTPH والأشغال العامة. يعمل إلى جانب ERPNext وFrappe HR، ويترك النواة كما هي، ويُبقي كل تخصيص تحت إدارة الإصدارات.
+- **الأنظمة:** Linux وsystemd وBash
+- **التطوير:** Python وJavaScript وFrappe وERPNext وFrappe HR
+- **إدارة الإصدارات:** Git
 
-- **إعداد الشركات** — بيانات الشركة القانونية في سجل Company القياسي.
-- **الموارد البشرية للأشغال العامة** — دليل منتقى يضم أكثر من 200 مسمّى وظيفي بالفرنسية خاص بقطاع BTPH، مستورد إلى Frappe HR.
-- **Quest Fleet** — المركبات والسائقون وخطط الصيانة والأعطال والفحوصات وتقارير تراعي الصلاحيات لأساطيل الأشغال العامة.
+## التواصل
 
-الشيفرة خاصة حاليًا. [اطلب جولة تعريفية](mailto:dekukoda41@users.noreply.github.com?subject=%D8%AC%D9%88%D9%84%D8%A9%20%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D8%AD%D9%88%D9%84%20Quest) أو اطّلع على [ملف Quest](https://dekukoda41.github.io/ar/#work).
-
-## ملاحظات ميدانية
-
-- النسخ الاحتياطي لغة حب.
-- `bench update` اختبار للشخصية.
-- إن لم يكن في Git، فهو مجرد إشاعة.
-- الخادم الإنتاجي المملّ عملٌ أُتقن.
-
-## العدّة اليومية
-
-`Python` · `Frappe / ERPNext` · `Frappe HR` · `JavaScript` · `Bash` · `systemd` · `Linux` · `Git`
-
----
-
-[dekukoda41.github.io](https://dekukoda41.github.io/ar/) · [البريد](mailto:dekukoda41@users.noreply.github.com) · [شيفرة الموقع](https://github.com/dekukoda41/dekukoda41.github.io)
-
-<sub>كُتب في الجزائر. بإشراف قطّة.</sub>
+[الموقع](https://dekukoda41.github.io/ar/) · [افتح تذكرة](https://github.com/dekukoda41/dekukoda41/issues/new)
 
 </div>
